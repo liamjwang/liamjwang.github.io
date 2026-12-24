@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Liam Wang</title>
+    <meta name="author" content="Liam Wang">
+    <meta name="description" content="Liam Wang, PhD student in Computer Science at the University of Michigan">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="images/favicon/favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+    <link rel="stylesheet" href="stylesheet.css">
+  </head>
+
+  <body>
+    <header>
+      <div>
+        <h1>William "Liam" Wang</h1>
+        <p>
+          I am a PhD student in Computer Science at the University of Michigan, advised by <a href="https://jjparkcv.github.io/">JJ Park</a>, and an NSF Graduate Research Fellow.
+          My research interests include neural solvers, 3D reconstruction, machine learning for medical imaging, and virtual and augmented reality.
+        </p>
+        <p>
+          <a href="mailto:githubio@liam.eml.cc">Email</a> &nbsp;/&nbsp;
+          <a href="https://www.linkedin.com/in/liamjwang">LinkedIn</a> &nbsp;/&nbsp;
+          <a href="https://github.com/liamjwang/">GitHub</a>
+        </p>
+      </div>
+      <img src="images/wjw_prof_2.jpg" alt="Liam Wang">
+    </header>
+
+    <main>
+      <h2>Research</h2>
+
+      <article>
+        <img src="images/ENS.png" alt="PDE solutions, residuals, and errors for ENS and two baselines">
+        <div>
+          <h3>Error-Conditioned Neural Solvers</h3>
+          <p class="citation">
+            Jiang H*, <strong>Wang LJ*</strong>, Chen PC, Kwak MS, Kim S, Bell B, Park JJ. (*co-first authors)<br>
+            <em>International Conference on Learning Representations (ICLR)</em>, 2027<br>
+            <a href="https://arxiv.org/abs/2606.27354">arXiv</a> &nbsp;/&nbsp;
+            <a href="https://neuralsolver.github.io/">Website</a> &nbsp;/&nbsp;
+            <a href="https://github.com/neuralsolver/error-conditioned-neural-solvers">Code</a>
+          </p>
+          <p>
+            A neural PDE solver that takes the PDE residual field as an input at each iteration and learns to correct its own predictions, instead of minimizing the residual directly.
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <img src="images/MoE3D.png" alt="Point clouds from VGGT and MoE3D, with stray points at depth boundaries in red">
+        <div>
+          <h3>MoE3D: A Mixture-of-Experts Module for 3D Reconstruction</h3>
+          <p class="citation">
+            Wang Z, Cao A, <strong>Wang LJ</strong>, Park JJ.<br>
+            <em>IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)</em>, 2027<br>
+            <a href="https://arxiv.org/abs/2601.05208">arXiv</a>
+          </p>
+          <p>
+            A mixture-of-experts module for feed-forward 3D reconstruction models. It combines multiple smooth depth predictions per pixel, which reduces artifacts at depth boundaries with little additional inference computation.
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <img src="images/model-blue.png" alt="FluoroSAM model architecture">
+        <div>
+          <h3>FluoroSAM: A Language-Promptable Foundation Model for Flexible X-Ray Image Segmentation</h3>
+          <p class="citation">
+            Killeen BD, <strong>Wang LJ</strong>, Iñigo B, Zhang H, Armand M, Taylor RH, Osgood G, Unberath M.<br>
+            <em>Medical Image Computing and Computer Assisted Intervention (MICCAI)</em>, 2025<br>
+            <a href="https://doi.org/10.1007/978-3-032-04981-0_24">Paper</a> &nbsp;/&nbsp;
+            <a href="https://arxiv.org/abs/2403.08059">arXiv</a> &nbsp;/&nbsp;
+            <a href="https://github.com/arcadelab/fluorosam">Code</a>
+          </p>
+          <p>
+            A language-promptable variant of the Segment-Anything Model, trained from scratch on 3M synthetic X-ray images from a wide variety of human anatomies, imaging geometries, and viewing angles.
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <img src="images/3Dcoronary.png" alt="Input X-ray angiograms and the output 3D reconstruction">
+        <div>
+          <h3>Toward Improved Non-Invasive Coronary Disease Assessment: 3D Coronary Reconstruction from X-Ray Angiography</h3>
+          <p class="citation">
+            <strong>Wang LJ</strong>, Figueroa CA, Park JJ.<br>
+            <em>U.S. National Congress on Computational Mechanics (USNCCM)</em>, 2025
+          </p>
+          <p>
+            A feed-forward transformer that reconstructs 3D coronary radiodensity volumes from multiple sparse, unsynchronized 2D angiograms, trained on unlabeled angiograms with an adversarial reconstruction loss.
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <img src="images/HaptiKart1.png" alt="A participant playing HaptiKart with a steering wheel">
+        <div>
+          <h3>HaptiKart: An engaging videogame reveals elevated proprioceptive bias in individuals with autism spectrum disorder</h3>
+          <p class="citation">
+            Lidstone DE, Singhala M, <strong>Wang LJ</strong>, Brown JD, Mostofsky SH.<br>
+            <em>PLOS Digital Health</em>, 2025<br>
+            <a href="https://doi.org/10.1371/journal.pdig.0000879">Paper</a>
+          </p>
+          <p>
+            A driving game with a steering wheel that delays either visual or proprioceptive feedback, used to measure how much players rely on each sense.
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <div>
+          <h3>Interactive Motion Planning for a 7-DOF Robot</h3>
+          <p class="citation">
+            Greene N, Pryor W, <strong>Wang LJ</strong>, Kazanzides P.<br>
+            <em>IEEE International Conference on Robotics and Automation (ICRA)</em>, 2025<br>
+            <a href="https://doi.org/10.1109/ICRA55743.2025.11128865">Paper</a>
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <img src="images/StandInMyShoes.png" alt="Virtual reality operating room with a C-arm X-ray system">
+        <div>
+          <h3>Stand in surgeon’s shoes: virtual reality cross-training to enhance teamwork in surgery</h3>
+          <p class="citation">
+            Killeen BD, Zhang H, <strong>Wang LJ</strong>, Liu Z, Kleinbeck C, Rosen M, Taylor RH, Osgood G, Unberath M.<br>
+            <em>International Journal of Computer Assisted Radiology and Surgery</em>, 2024<br>
+            <a href="https://doi.org/10.1007/s11548-024-03138-7">Paper</a>
+          </p>
+          <p>
+            A curriculum in which surgeons and non-surgeons swap roles inside a realistic VR operating room for X-ray guided pelvic trauma surgery.
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <img src="images/smartphone.png" alt="Radiation treatment simulation shown on a smartphone">
+        <div>
+          <h3>Smartphone-based augmented reality patient education in radiation oncology</h3>
+          <p class="citation">
+            <strong>Wang LJ</strong>, Casto B, Reyes-Molyneux N, Chance WW, Wang SJ.<br>
+            <em>Technical Innovations &amp; Patient Support in Radiation Oncology</em>, 2024<br>
+            <a href="https://doi.org/10.1016/j.tipsro.2023.100229">Paper</a> &nbsp;/&nbsp;
+            <a href="https://liamjwang.github.io/radoncxr-example/">Demo (open on a phone)</a>
+          </p>
+          <p>
+            An augmented reality app that shows patients a simulation of themselves receiving their actual radiotherapy plan on a smartphone or tablet.
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <img src="images/LP.png" alt="Tracked needle navigation and the HoloLens headset view">
+        <div>
+          <h3>Wearable Mechatronic Ultrasound-Integrated AR Navigation System for Lumbar Puncture Guidance</h3>
+          <p class="citation">
+            Jiang B*, <strong>Wang LJ*</strong>, Xu K, Hossbach M, Demir A, Rajan P, Taylor RH, Moghekar A, Foroughi P, Kazanzides P, Boctor EM. (*co-first authors)<br>
+            <em>IEEE Transactions on Medical Robotics and Bionics</em>, 2023<br>
+            <a href="https://doi.org/10.1109/TMRB.2023.3319963">Paper</a>
+          </p>
+          <p>
+            A lumbar puncture guidance system that combines a wearable ultrasound device, bone surface estimation, and augmented reality needle guidance on a HoloLens or tablet.
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <div>
+          <h3>Active Needle Tracking with Wearable 2-DOF Ultrasound Scanner for Lumbar Puncture Guidance</h3>
+          <p class="citation">
+            Jiang B, <strong>Wang LJ</strong>, Xu K, Moghekar A, Kazanzides P, Boctor EM.<br>
+            <em>IEEE International Ultrasonics Symposium (IUS)</em>, 2023<br>
+            <a href="https://doi.org/10.1109/IUS51837.2023.10307139">Paper</a>
+          </p>
+          <p>
+            A method for tracking the needle in real time with a wearable ultrasound scanner, using constrained optimization to find the smallest sweeping motion that captures the full needle shaft.
+          </p>
+        </div>
+      </article>
+
+      <article>
+        <img src="images/satellite.png" alt="VR interface for teleoperating a satellite servicing robot">
+        <div>
+          <h3>A Virtual Reality Planning Environment for High-Risk, High-Latency Teleoperation</h3>
+          <p class="citation">
+            Pryor W, <strong>Wang LJ</strong>, Chatterjee A, Vagvolgyi BP, Deguet A, Leonard S, Whitcomb LL, Kazanzides P.<br>
+            <em>IEEE International Conference on Robotics and Automation (ICRA)</em>, 2023<br>
+            <a href="https://doi.org/10.1109/ICRA48891.2023.10161029">Paper</a>
+          </p>
+          <p>
+            A 3D virtual reality interface for planning and supervising robot motions in space, implemented on a Meta Quest 2. It improved operator load compared to the conventional 2D interface, with no decrease in task performance.
+          </p>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      Design based on <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron's website</a>
+    </footer>
+  </body>
+</html>
